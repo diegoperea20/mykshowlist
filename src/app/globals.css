@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  /* Tema dark fijo (mismo look que listanime) */
+  --background: #1b1b1b;
+  --foreground: #eaeaea;
+  --card: #232323;
+  --panel: #1f1f1f;
+  --chip: #2c2c2c;
+  --border: #333333;
+  --accent: #4a90d9;
+  --star: #f5c04a;
+  --ok: #2ecc71;
+  --danger: #e74c3c;
+  --muted: #a3a3a3;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-panel: var(--panel);
+  --color-chip: var(--chip);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-star: var(--star);
+  --color-ok: var(--ok);
+  --color-danger: var(--danger);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Scrollbar fino para dropdowns y listas de categorías */
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: #3a3a3a;
+  border-radius: 999px;
+}
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
