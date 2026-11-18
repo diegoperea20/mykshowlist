@@ -84,7 +84,7 @@ const db =[
       "image": "https://i.mydramalist.com/ZW3WO_4f.jpg",
       "value": 5,
       "category": [
-            "Comedy",  "Variety Show", "Reality Show" 
+            "Comedy",  "Variety Show" 
       ],
       "description": "Las grandes estrellas de Corea se reúnen para poner a prueba su «sexto sentido». Cada semana, se encontrarán con lugares o personas que son tendencia, y deberán identificar cuál de ellos es un montaje falso. El equipo de producción emplea todos sus recursos y esfuerzos para crear un montaje falso que parezca absolutamente auténtico. El participante que logre identificar correctamente el montaje falso recibirá un gran premio, mientras que aquel que tome la decisión equivocada deberá enfrentarse a un castigo.",
       "status": "Finalizado"
@@ -95,7 +95,7 @@ const db =[
       "image": "https://i.mydramalist.com/Eby45_4f.jpg",
       "value": 5,
       "category": [
-            "Comedy",  "Variety Show", "Reality Show" 
+            "Comedy",  "Variety Show"
       ],
       "description": "Una serie de variedades centrada en la resolución de misterios, en la que los participantes deben dividirse en equipos y determinar qué es real y qué es inventado.",
       "status": "Finalizado"
@@ -106,7 +106,7 @@ const db =[
       "image": "https://i.mydramalist.com/X5X4x_4f.jpg",
       "value": 5,
       "category": [
-            "Comedy",  "Variety Show", "Reality Show" 
+            "Comedy",  "Variety Show"
       ],
       "description": "Las grandes estrellas de Corea se han reunido para volver a poner a prueba su «sexto sentido». Oh Na Ra, Jessi, Mi Joo, Lee Sang Yeob y Yu Jae Seok regresan en esta tercera temporada, que llega con nuevas reglas: ahora se trata de un juego por equipos en el que deberán elegir la respuesta correcta para ganar premios increíbles al final de la temporada. Y, lo más importante: ¡hay un espía entre los participantes! El espía intentará engañar al resto del grupo mientras visitan tres lugares cada semana. En cada entrega, se encontrarán con los sitios o las personas que están más de moda, y su misión será identificar cuál de ellos es un montaje falso. El equipo de producción emplea todos sus recursos y esfuerzos para crear escenarios ficticios que parecen absolutamente reales. ¡No te pierdas este programa de variedades que pondrá a prueba tu sexto sentido y te dejará totalmente desconcertado!.",
       "status": "Finalizado"
@@ -659,6 +659,28 @@ const db =[
         "Reality Show" , "Survival Show", "Competition" , "Mistery"
       ],
       "description": "«The Time Hotel» es un programa de supervivencia en el que 10 huéspedes compiten por ser el último en permanecer en el «Time Hotel». En este lugar, todo se paga con tiempo en lugar de con dinero, y el huésped debe abandonar el hotel en cuanto se le agota su tiempo. Los participantes pueden acceder a diversos servicios —desde restaurantes y cafeterías hasta el servicio de habitaciones— utilizando tiempo como moneda de pago. El ganador final, aquel que logre gestionar su tiempo hasta el último momento, recibirá un premio en efectivo de hasta 300 millones de wones. A través de las estrategias de supervivencia que despliega cada participante —que incluyen desde alianzas hasta mentiras, traiciones y conspiraciones—, el programa ofrece una fascinante visión de la compleja naturaleza humana.",
+      "status": "Finalizado"
+    },
+     {
+      "id": 61,
+      "name": "Bloody Game X",
+      "image": "https://i.mydramalist.com/ABKXBg_4f.jpg",
+      "value": 4.4,
+      "category": [
+        "Reality Show" , "Survival Show", "Competition" , "Mistery"
+      ],
+      "description": "Presenta juegos de supervivencia extrema entre los participantes más fuertes, tanto en capacidad intelectual como en aptitudes físicas.Esta temporada rompe con el esquema habitual —centrado en la supervivencia individual— al introducir una estructura de «batalla por equipos» en toda regla lo que promete un nuevo nivel de tensión.",
+      "status": "Finalizado"
+    },
+     {
+      "id": 62,
+      "name": "Sixth Sense: B-Side ",
+      "image": "https://i.mydramalist.com/mOR5YP_4f.jpg",
+      "value": 5,
+      "category": [
+         "Comedy",  "Variety Show"
+      ],
+      "description": "El exitoso programa de variedades *Sixth Sense* regresa con una nueva temporada. El elenco visita lugares inusuales y conoce a personas sorprendentes. Deben usar sus sentidos para encontrar lo falso, que se oculta entre lo auténtico.",
       "status": "Finalizado"
     },
 
