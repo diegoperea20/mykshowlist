@@ -16,7 +16,7 @@ const db =[
       "image": "https://i.mydramalist.com/d0wroA_4f.jpg",
       "value": 5,
       "category": [
-        "Variety Show", "Reality Show" , "Survival Show", "Competition" , "Mistery"
+         "Reality Show" , "Survival Show", "Competition" , "Mistery"
         
       ],
       "description": "Un programa de entretenimiento de supervivencia basado en juegos mentales, que otorga hasta 500 millones de wones coreanos al ganador. Los participantes —entre ellos celebridades, influencers y otros concursantes— comienzan enfrentándose a la propuesta del diablo: quitarse sus máscaras sociales y revelar su verdadera identidad.",
@@ -681,6 +681,17 @@ const db =[
          "Comedy",  "Variety Show"
       ],
       "description": "El exitoso programa de variedades *Sixth Sense* regresa con una nueva temporada. El elenco visita lugares inusuales y conoce a personas sorprendentes. Deben usar sus sentidos para encontrar lo falso, que se oculta entre lo auténtico.",
+      "status": "Finalizado"
+    },
+     {
+      "id": 63,
+      "name": "The Devil's Plan 3: Dead Again",
+      "image": "https://i.mydramalist.com/3voDDW_3f.jpg",
+      "value": 4.5,
+      "category": [
+         "Reality Show" , "Survival Show", "Competition" , "Mistery"
+      ],
+      "description": "Se trata de un programa survival que, en un entorno complejo y con variables impredecibles, determina a un único ganador; en él participan tanto jugadores legendarios que han triunfado en juegos de supervivencia mental como nuevas figuras que destacan con gran fuerza.",
       "status": "Finalizado"
     },
 
